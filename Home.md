@@ -1,5 +1,9 @@
 Welcome to the ccrp-academic-partner-pages wiki! This provides information on all academic partners actively developing sites
 
+<img width="771" alt="Screenshot 2024-07-12 at 15 07 50" src="https://github.com/user-attachments/assets/8240b6cb-d2bb-4244-9a93-5c8288af1a79">
+
+Updated July 2024
+
 * [Colouring Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
 * [Colouring Bahrain](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
 * [Colouring Britain](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
@@ -17,12 +21,6 @@ Welcome to the ccrp-academic-partner-pages wiki! This provides information on al
 * [Colouring Sweden](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-SWEDEN)
 * [Colouring Switzerland](https://github.com/colouring-cities/manual/wiki/M9.-COLOURING-LEBANON
 
-1.
-1. 
-
-
-
-
-
+* [New country template]
 
 [M3.1 News](https://github.com/colouring-cities/manual/wiki/M3.1-News)
