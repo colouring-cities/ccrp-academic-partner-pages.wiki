@@ -1,4 +1,4 @@
-Welcome to the ccrp-academic-partner-pages wiki! This provides information on all academic partners actively developing sites
+Welcome to the ccrp-academic-partner-pages wiki This provides information on all academic partners actively developing sites
 
 <img width="771" alt="Screenshot 2024-07-12 at 15 07 50" src="https://github.com/user-attachments/assets/8240b6cb-d2bb-4244-9a93-5c8288af1a79">
 
