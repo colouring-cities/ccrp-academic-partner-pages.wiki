@@ -17,7 +17,7 @@ Updated July 2024
 * [Colouring Keyna](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-KENYA)
 * [Colouring Lebanon](https://github.com/colouring-cities/manual/wiki/COLOURING-LEBANON)
 * [Colouring Philippines](https://github.com/colouring-cities/manual/wiki/M9.-COLOURING-PHILIPPINES)
-* [Colouring South Korea](https://github.com/colouring-cities/manual/wiki/M9.-COLOURING-SOUTH KOREA)
+* [Colouring South Korea](https://github.com/colouring-cities/manual/wiki/COLOURING-SOUTH KOREA)
 * [Colouring Sweden](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-SWEDEN)
 * [Colouring Switzerland](https://github.com/colouring-cities/manual/wiki/COLOURING-SWITZERLAND)
 * [Colouring Turkey](https://github.com/colouring-cities/manual/wiki/COLOURING-TURKEY)
