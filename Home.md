@@ -1,7 +1,7 @@
 Welcome to the ccrp-academic-partner-pages wiki This provides information on all academic partners actively developing sites
 
-<img width="939" alt="Screenshot 2024-07-17 at 11 57 22" src="https://github.com/user-attachments/assets/95c60f11-b726-4600-8e01-ee31573f2a14">
 
+<img width="832" alt="Screenshot 2024-07-29 at 13 57 19" src="https://github.com/user-attachments/assets/7769e209-c77f-40f7-b5f7-ace6e86dae51">
 
 Updated July 2024
 
@@ -13,10 +13,11 @@ Updated July 2024
 * [Colouring Germany](https://github.com/colouring-cities/manual/wiki/M5.-COLOURING-GERMANY)
 * [Colouring Greece](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-GREECE)
 * [Colouring Hungary](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-HUNGARY)
+* [Colouring Iceland](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-ICELAND)
 * [Colouring Indonesia](https://github.com/colouring-cities/manual/wiki/M8.-COLOURING-INDONESIA)
 * [Colouring Keyna](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-KENYA)
 * [Colouring Lebanon](https://github.com/colouring-cities/manual/wiki/COLOURING-LEBANON)
-* [Colouring Philippines](https://github.com/colouring-cities/manual/wiki/M9.-COLOURING-PHILIPPINES)
+* [Colouring Philippines](https://github.com/colouring-cities/manual/wiki/COLOURING-PHILIPPINES)
 * [Colouring South Korea](https://github.com/colouring-cities/manual/wiki/-COLOURING-SOUTH KOREA)
 * [Colouring Sweden](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-SWEDEN)
 * [Colouring Switzerland](https://github.com/colouring-cities/manual/wiki/COLOURING-SWITZERLAND)
