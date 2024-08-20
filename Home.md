@@ -26,5 +26,3 @@ Updated July 2024
 * [Colouring Turkey](https://github.com/colouring-cities/manual/wiki/COLOURING-TURKEY)
 
 * [New country template](https://github.com/colouring-cities/manual/wiki/PARTNER TEMPLATE)
-
-[M3.1 News](https://github.com/colouring-cities/manual/wiki/M3.1-News)
