@@ -6,6 +6,7 @@ Welcome to the ccrp-academic-partner-pages wiki This provides information on all
 Updated July 2024
 
 * [Colouring Australia](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRALIA)
+* [Colouring Austria](https://github.com/colouring-cities/manual/wiki/M1.-COLOURING-AUSTRIA)
 * [Colouring Bahrain](https://github.com/colouring-cities/manual/wiki/M2.-COLOURING-BAHRAIN)
 * [Colouring Britain](https://github.com/colouring-cities/manual/wiki/M3.-COLOURING-BRITAIN)
 * [Colouring Canada](https://github.com/colouring-cities/manual/wiki/M10.-COLOURING-CANADA)
@@ -18,6 +19,7 @@ Updated July 2024
 * [Colouring Keyna](https://github.com/colouring-cities/manual/wiki/M6.-COLOURING-KENYA)
 * [Colouring Lebanon](https://github.com/colouring-cities/manual/wiki/COLOURING-LEBANON)
 * [Colouring Philippines](https://github.com/colouring-cities/manual/wiki/COLOURING-PHILIPPINES)
+* [Colouring South Africa](https://github.com/colouring-cities/manual/wiki/COLOURING-SOUTHAFRICA)
 * [Colouring South Korea](https://github.com/colouring-cities/manual/wiki/-COLOURING-SOUTHKOREA)
 * [Colouring Sweden](https://github.com/colouring-cities/manual/wiki/M7.-COLOURING-SWEDEN)
 * [Colouring Switzerland](https://github.com/colouring-cities/manual/wiki/COLOURING-SWITZERLAND)
