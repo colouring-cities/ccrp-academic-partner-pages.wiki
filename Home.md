@@ -1,5 +1,4 @@
-Welcome to the ccrp-academic-partner-pages wiki This provides information on all academic partners actively developing sites
-
+Welcome to the CCRP Academic Partner wiki This provides information on all academic partners actively involved in developing platforms as part of the CCRP network
 
 <img width="832" alt="Screenshot 2024-07-29 at 13 57 19" src="https://github.com/user-attachments/assets/7769e209-c77f-40f7-b5f7-ace6e86dae51">
 
