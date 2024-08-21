@@ -24,4 +24,3 @@ Updated July 2024
 * [Colouring Switzerland](https://github.com/colouring-cities/manual/wiki/COLOURING-SWITZERLAND)
 * [Colouring Turkey](https://github.com/colouring-cities/manual/wiki/COLOURING-TURKEY)
 
-* [New country template](https://github.com/colouring-cities/manual/wiki/PARTNER TEMPLATE)
